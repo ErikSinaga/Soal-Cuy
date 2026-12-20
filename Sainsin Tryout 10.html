@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Pengetahuan Kuantitatif (Soal 1–20)</title>
+<script>
+  window.MathJax = {
+    tex: { inlineMath: [['\\(', '\\)'], ['$', '$']] }
+  };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>
+  body {
+    font-family: "Times New Roman", Times, serif;
+    background: #e0e0e0;
+    margin: 0;
+    padding: 20px;
+    color: #111;
+  }
+  .page {
+    background: #fdfcf8;
+    width: 900px;
+    margin: 0 auto 40px auto;
+    padding: 35px 40px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    position: relative;
+    overflow: hidden;
+  }
+  .header-box {
+    border: 3px solid #111;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: 22px;
+    letter-spacing: 1px;
+    padding: 6px 0;
+    margin-bottom: 18px;
+  }
+  .columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 28px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11.5px;
+    line-height: 1.35;
+  }
+  .col {
+    width: 48%;
+    position: relative;
+    z-index: 2;
+  }
+  .q-title {
+    font-weight: bold;
+    margin-top: 12px;
+    margin-bottom: 3px;
+    font-size: 12.5px;
+  }
+  .q-title .exam-code {
+    color: #4a1525;
+  }
+  .question p {
+    margin: 3px 0 6px 0;
+    text-align: justify;
+  }
+  .options {
+    margin: 4px 0 8px 0;
+  }
+  .option-item {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 4px 8px;
+    margin-bottom: 4px;
+    background: #fff;
+  }
+  table.q-table {
+    border-collapse: collapse;
+    width: 95%;
+    margin: 6px 0 8px 0;
+    font-size: 11.5px;
+  }
+  table.q-table th, table.q-table td {
+    border: 1.5px solid #111;
+    padding: 5px 8px;
+    text-align: center;
+    vertical-align: middle;
+  }
+  table.q-table th {
+    background: #e6e6e6;
+    font-weight: bold;
+    font-size: 14px;
+  }
+  .watermark {
+    position: absolute;
+    right: 185px;
+    top: 120px;
+    bottom: 60px;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-family: Impact, Arial Black, sans-serif;
+    font-size: 34px;
+    letter-spacing: 6px;
+    color: rgba(225, 155, 115, 0.30);
+    user-select: none;
+    pointer-events: none;
+    z-index: 1;
+    white-space: nowrap;
+  }
+  .map-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 8px 0;
+  }
+  .map-container svg {
+    background: #ffffff;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+  }
+  .img-caption {
+    font-size: 10.5px;
+    font-style: italic;
+    color: #444;
+    margin-top: 4px;
+    text-align: center;
+  }
+  .tf-item {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 5px 8px;
+    margin-bottom: 6px;
+    background: #fff;
+  }
+  .note-box {
+    border-left: 4px solid #999;
+    padding: 4px 10px;
+    margin: 6px 0;
+    font-style: italic;
+    background: #f3f3f3;
+    font-size: 11px;
+  }
+  .short-answer {
+    margin: 8px 0;
+  }
+  .short-answer input {
+    width: 140px;
+    padding: 5px 8px;
+    border: 1.5px solid #999;
+    border-radius: 5px;
+    font-size: 12px;
+  }
+  .footer {
+    margin-top: 25px;
+    text-align: right;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    font-weight: bold;
+    color: #333;
+  }
+  .footer .page-num {
+    color: #b45309;
+    font-size: 16px;
+    margin-left: 4px;
+  }
+  /* Gaya khusus halaman kunci jawaban */
+  .answer-key-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    margin-top: 10px;
+  }
+  .answer-key-table th, .answer-key-table td {
+    border: 1px solid #bbb;
+    padding: 6px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .answer-key-table th {
+    background: #e6e6e6;
+    font-weight: bold;
+  }
+  .key-highlight {
+    font-weight: bold;
+    color: #047857;
+  }
+</style>
+</head>
+<body>
+
+<!-- ==================== HALAMAN 1 (SOAL 1–5) ==================== -->
+<div class="page">
+  <div class="header-box">PENGETAHUAN KUANTITATIF (SOAL 1–5)</div>
+  <div class="watermark">BELAJAR MINIMAL, HASIL MAKSIMAL</div>
+
+  <div class="columns">
+    <!-- KOLOM KIRI -->
+    <div class="col">
+      <!-- SOAL 1 -->
+      <div class="question">
+        <div class="q-title">1) <span class="exam-code">LATIHAN PK/1 (Domain Fungsi Akar)</span></div>
+        <p>Nilai \(x\) yang memenuhi dari \(\dfrac{2}{\sqrt{5 - x}}\) adalah...</p>
+        <div class="options">
+          <div class="option-item">A) \(x \le 5\)</div>
+          <div class="option-item">B) \(0 < x \le 5\)</div>
+          <div class="option-item">C) \(x \ge 5\)</div>
+          <div class="option-item">D) \(x < 0 \text{ atau } x \ge 5\)</div>
+          <div class="option-item">E) \(x < 5\)</div>
+        </div>
+      </div>
+
+      <!-- SOAL 2 -->
+      <div class="question">
+        <div class="q-title">2) <span class="exam-code">LATIHAN PK/2 (Kecukupan Data Aljabar)</span></div>
+        <p>Berapakah nilai dari \(\dfrac{1}{4}x\)?</p>
+        <p style="margin-left:10px;">
+          1. \(\dfrac{1}{8}x = 8\)<br>
+          2. \(\dfrac{7}{8}x = 56\)
+        </p>
+        <p>Tentukan pernyataan yang dibutuhkan!</p>
+        <div class="options">
+          <div class="option-item">A) Pernyataan 1 SAJA cukup untuk menjawab tapi pernyataan 2 SAJA tidak cukup.</div>
+          <div class="option-item">B) Pernyataan 2 SAJA cukup untuk menjawab tapi pernyataan 1 SAJA tidak cukup.</div>
+          <div class="option-item">C) DUA pernyataan BERSAMA-SAMA cukup untuk menjawab satu pernyataan, tetapi SATU pernyataan saja tidak cukup.</div>
+          <div class="option-item">D) Pernyataan 1 SAJA cukup untuk menjawab dan pernyataan 2 SAJA cukup.</div>
+          <div class="option-item">E) Pernyataan 1 dan pernyataan 2 tidak cukup untuk menjawab perntanyaan tersebut</div>
+        </div>
+      </div>
+
+      <!-- SOAL 3 -->
+      <div class="question">
+        <div class="q-title">3) <span class="exam-code">LATIHAN PK/3 (Statistika Data Tunggal)</span></div>
+        <p>Jarak lompatan: 7.7, 6.8, 6.5, 8.0, 8.5.<br>
+        Berapa mediannya?</p>
+        <div class="options">
+          <div class="option-item">A) 6.5</div>
+          <div class="option-item">B) 6.8</div>
+          <div class="option-item">C) 7.7</div>
+          <div class="option-item">D) 8.0</div>
+          <div class="option-item">E) 8.5</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- KOLOM KANAN -->
+    <div class="col">
+      <!-- SOAL 4 -->
+      <div class="question">
+        <div class="q-title">4) <span class="exam-code">LATIHAN PK/4 (Geometri Bidang Datar)</span></div>
+        <p>Perhatikan gambar berikut!</p>
+
+        <!-- SVG GAMBAR SOAL 4 -->
+        <div class="map-container">
+          <svg width="240" height="240" viewBox="0 0 240 240">
+            <path d="M 240,60 A 60,60 0 0,1 180,120 A 60,60 0 0,1 240,180 Z" fill="#4caf50"/>
+            <circle cx="60" cy="60" r="60" fill="none" stroke="#d32f2f" stroke-width="5"/>
+            <circle cx="180" cy="60" r="60" fill="none" stroke="#d32f2f" stroke-width="5"/>
+            <circle cx="60" cy="180" r="60" fill="none" stroke="#d32f2f" stroke-width="5"/>
+            <circle cx="180" cy="180" r="60" fill="none" stroke="#d32f2f" stroke-width="5"/>
+            <rect x="2.5" y="2.5" width="235" height="235" fill="none" stroke="#d32f2f" stroke-width="5"/>
+          </svg>
+          <div class="img-caption">Gambar digunakan untuk nomor 4</div>
+        </div>
+
+        <p>Jika sisi persegi 16 cm, maka luas area arsiran adalah:</p>
+        <div class="options">
+          <div class="option-item">A) \((4 - \pi)\)</div>
+          <div class="option-item">B) \(2(4 - \pi)\)</div>
+          <div class="option-item">C) \(4(4 - \pi)\)</div>
+          <div class="option-item">D) \(6(4 - \pi)\)</div>
+          <div class="option-item">E) \(8(4 - \pi)\)</div>
+        </div>
+      </div>
+
+      <!-- SOAL 5 -->
+      <div class="question">
+        <div class="q-title">5) <span class="exam-code">LATIHAN PK/5 (Barisan Aritmatika)</span></div>
+        <p>Diketahui sebuah barisan aritmatika yang terdiri dari 3 bilangan sebagai berikut:</p>
+        <p style="text-align:center; font-size:13px;">\(a + b,\quad b + c,\quad c + a\)</p>
+        <p>Jika \(a, b, c\) adalah bilangan bulat, maka ...</p>
+        <div class="options">
+          <div class="option-item">A) Suku pertama barisan dipastikan adalah bilangan ganjil</div>
+          <div class="option-item">B) Suku pertama barisan dipastikan adalah bilangan genap</div>
+          <div class="option-item">C) Suku kedua barisan dipastikan adalah bilangan ganjil</div>
+          <div class="option-item">D) Suku kedua barisan dipastikan adalah bilangan genap</div>
+          <div class="option-item">E) Suku ketiga barisan dipastikan adalah bilangan ganjil</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">Pengetahuan Kuantitatif <span class="page-num">| Hal. 1</span></div>
+</div>
+
+<!-- ==================== HALAMAN 2 (SOAL 6–10) ==================== -->
+<div class="page">
+  <div class="header-box">PENGETAHUAN KUANTITATIF (SOAL 6–10)</div>
+  <div class="watermark">BELAJAR MINIMAL, HASIL MAKSIMAL</div>
+
+  <div class="columns">
+    <!-- KOLOM KIRI -->
+    <div class="col">
+      <!-- SOAL 6 -->
+      <div class="question">
+        <div class="q-title">6) <span class="exam-code">LATIHAN PK/6 (Barisan Aritmatika)</span></div>
+        <p>Diketahui sebuah barisan aritmatika yang terdiri dari 3 bilangan sebagai berikut:</p>
+        <p style="text-align:center; font-size:13px;">\(a + b,\quad b + c,\quad c + a\)</p>
+        <p>Jika \(a, b, c\) adalah bilangan bulat, tentukan nilai kebenaran pernyataan di bawah ini!</p>
+
+        <div class="tf-item">
+          <strong>I</strong> Jika \(a = 1,\ b = 2\), maka \(c = 1\)
+        </div>
+        <div class="tf-item">
+          <strong>II</strong> Jika \(a = -1,\ b = 1\), maka \(c = -3\)
+        </div>
+        <div class="tf-item">
+          <strong>III</strong> Jika \(b = 3,\ c = 1\), maka \(a = 2\)
+        </div>
+        <div class="tf-item">
+          <strong>IV</strong> Jika \(a = 1,\ c = -1\), maka \(b = 2\)
+        </div>
+        <div class="tf-item">
+          <strong>V</strong> Jika \(a = -2,\ c = 1\), maka \(b = -5\)
+        </div>
+      </div>
+
+      <!-- SOAL 7 -->
+      <div class="question">
+        <div class="q-title">7) <span class="exam-code">LATIHAN PK/7 (Matriks dan Determinan)</span></div>
+        <p>Diberikan matriks \(A, B, C\) dengan nilai matriks sebagai berikut:</p>
+        <p style="font-size:12.5px; margin-left:10px;">
+          \(A = \begin{pmatrix} -1 & 2 \\ 3 & 7 \end{pmatrix}\)<br>
+          \(B = \begin{pmatrix} 3 & 1 \\ -5 & 11 \end{pmatrix}\)<br>
+          \(C = \begin{pmatrix} 2 & -4 \\ 6 & 8 \end{pmatrix}\)
+        </p>
+        <p>Nilai determinan dari matriks \(A^2 \times B \times C^{-1}\) adalah ...</p>
+        <div class="options">
+          <div class="option-item">A) \(\dfrac{494}{20}\)</div>
+          <div class="option-item">B) \(-\dfrac{494}{20}\)</div>
+          <div class="option-item">C) \(\dfrac{3211}{20}\)</div>
+          <div class="option-item">D) \(-\dfrac{3211}{20}\)</div>
+          <div class="option-item">E) \(\dfrac{18772}{20}\)</div>
+        </div>
+      </div>
+
+      <!-- SOAL 8 -->
+      <div class="question">
+        <div class="q-title">8) <span class="exam-code">LATIHAN PK/8 (Kombinatorika)</span></div>
+        <p>Diberikan bilangan bulat \(a, b, c\) dengan \(a > b > c > 0\). Banyaknya bilangan 3 digit \(\overline{abc}\) yang bisa dibentuk adalah ...</p>
+        <div class="options">
+          <div class="option-item">A) 36</div>
+          <div class="option-item">B) 54</div>
+          <div class="option-item">C) 84</div>
+          <div class="option-item">D) 120</div>
+          <div class="option-item">E) 144</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- KOLOM KANAN -->
+    <div class="col">
+      <!-- SOAL 9 -->
+      <div class="question">
+        <div class="q-title">9) <span class="exam-code">LATIHAN PK/9 (Geometri Analitik)</span></div>
+        <p>Jarak horizontal titik \((x_0, y_0)\) ke garis \(l : x = ay + b\) didefinisikan sebagai \(d = |x_0 - (ay_0 + b)|\). Sebagai contoh, jarak horizontal titik \((-4, 2)\) ke garis \(l\) adalah 5. Rata-rata jarak \((0, 2)\), \((-1, 3)\) dan \((2, 3)\) ke garis \(4x = y - 3\) adalah....</p>
+
+        <!-- SVG GRAFIK SOAL 9 -->
+        <div class="map-container">
+          <svg width="260" height="210" viewBox="0 0 260 210">
+            <line x1="15" y1="145" x2="245" y2="145" stroke="#111" stroke-width="2"/>
+            <polygon points="245,145 237,141 237,149" fill="#111"/>
+            <polygon points="15,145 23,141 23,149" fill="#111"/>
+            <text x="246" y="155" font-size="13" font-weight="bold" font-family="Times New Roman">x</text>
+
+            <line x1="118" y1="200" x2="118" y2="12" stroke="#111" stroke-width="2"/>
+            <polygon points="118,12 114,20 122,20" fill="#111"/>
+            <polygon points="118,200 114,192 122,192" fill="#111"/>
+            <text x="124" y="20" font-size="13" font-weight="bold" font-family="Times New Roman">y</text>
+
+            <line x1="52" y1="42" x2="195" y2="182" stroke="#111" stroke-width="2"/>
+            <text x="60" y="42" font-size="13" font-style="italic" font-weight="bold" font-family="Times New Roman">l</text>
+
+            <circle cx="52" cy="122" r="4" fill="#c62828" stroke="#111" stroke-width="1"/>
+            <text x="15" y="138" font-size="11" font-weight="bold" font-family="Arial">B(-4,2)</text>
+            <line x1="58" y1="122" x2="128" y2="122" stroke="#111" stroke-width="1.5" stroke-dasharray="5,4"/>
+            <path d="M 52,102 L 52,105 L 128,105 L 128,102" fill="none" stroke="#111" stroke-width="1.5"/>
+            <text x="88" y="99" font-size="12" font-weight="bold" font-family="Times New Roman">5</text>
+
+            <circle cx="205" cy="134" r="4" fill="#c62828" stroke="#111" stroke-width="1"/>
+            <text x="196" y="124" font-size="11" font-weight="bold" font-family="Arial">A(6,1)</text>
+            <line x1="143" y1="134" x2="198" y2="134" stroke="#111" stroke-width="1.5" stroke-dasharray="5,4"/>
+            <path d="M 143,114 L 143,117 L 198,117 L 198,114" fill="none" stroke="#111" stroke-width="1.5"/>
+            <text x="166" y="111" font-size="12" font-weight="bold" font-family="Times New Roman">4</text>
+          </svg>
+          <div class="img-caption">Gambar digunakan untuk nomor 9</div>
+        </div>
+
+        <div class="options">
+          <div class="option-item">A) 3</div>
+          <div class="option-item">B) \(1\frac{1}{12}\)</div>
+          <div class="option-item">C) \(2\frac{2}{3}\)</div>
+          <div class="option-item">D) \(3\frac{1}{2}\)</div>
+          <div class="option-item">E) 9</div>
+        </div>
+      </div>
+
+      <!-- SOAL 10 -->
+      <div class="question">
+        <div class="q-title">10) <span class="exam-code">LATIHAN PK/10 (Komposisi Fungsi)</span></div>
+        <p>Jika \(f(x) = \dfrac{x - 8011}{x - 1}\), maka nilai dari \((f \circ f \circ f \circ f \circ f \circ f)(2024)\) adalah....</p>
+        <div class="options">
+          <div class="option-item">A) 2022</div>
+          <div class="option-item">B) 2023</div>
+          <div class="option-item">C) 2024</div>
+          <div class="option-item">D) 2025</div>
+          <div class="option-item">E) \(-\dfrac{5987}{2023}\)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">Pengetahuan Kuantitatif <span class="page-num">| Hal. 2</span></div>
+</div>
+
+<!-- ==================== HALAMAN 3 (SOAL 11–15) ==================== -->
+<div class="page">
+  <div class="header-box">PENGETAHUAN KUANTITATIF (SOAL 11–15)</div>
+  <div class="watermark">BELAJAR MINIMAL, HASIL MAKSIMAL</div>
+
+  <div class="columns">
+    <!-- KOLOM KIRI -->
+    <div class="col">
+      <!-- SOAL 11 -->
+      <div class="question">
+        <div class="q-title">11) <span class="exam-code">LATIHAN PK/11 (Fungsi Invers & Kuantitas)</span></div>
+        <p>Jika \(f(x) = \dfrac{2x + 8}{x + 1}\) dan \(f^{-1}(f(x) + 4) = 7\), maka tentukan hubungan kuantitas yang tepat antara \(P\) dan \(Q\)</p>
+        <table class="q-table">
+          <tr><th>P</th><th>Q</th></tr>
+          <tr><td>\(13x\)</td><td>\(-36\)</td></tr>
+        </table>
+        <div class="options">
+          <div class="option-item">A) \(P > Q\)</div>
+          <div class="option-item">B) \(P < Q\)</div>
+          <div class="option-item">C) \(P = Q\)</div>
+          <div class="option-item">D) Hubungan kuantitas antara \(P\) dan \(Q\) tidak dapat ditentukan</div>
+          <div class="option-item">E) •</div>
+        </div>
+      </div>
+
+      <!-- SOAL 12 -->
+      <div class="question">
+        <div class="q-title">12) <span class="exam-code">LATIHAN PK/12 (Perbandingan Kuantitas Aljabar)</span></div>
+        <p>Diketahui \(0 < x < 1\).</p>
+        <table class="q-table">
+          <tr><th>P</th><th>Q</th></tr>
+          <tr>
+            <td>\(\dfrac{1 - x^4}{1 - x^2}\)</td>
+            <td>\(1 + \sqrt{x}\)</td>
+          </tr>
+        </table>
+        <p>Manakah hubungan yang benar antara kuantitas P dan Q berikut berdasarkan informasi yang diberikan?</p>
+        <div class="options">
+          <div class="option-item">A) \(P > Q\)</div>
+          <div class="option-item">B) \(P < Q\)</div>
+          <div class="option-item">C) \(P = Q\)</div>
+          <div class="option-item">D) Informasi yang diberikan tidak cukup untuk memutuskan salah satu dari tiga pilihan di atas.</div>
+          <div class="option-item">E) •</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- KOLOM KANAN -->
+    <div class="col">
+      <!-- SOAL 13 -->
+      <div class="question">
+        <div class="q-title">13) <span class="exam-code">LATIHAN PK/13 (Sistem Persamaan Linear)</span></div>
+        <p>Diketahui sistem persamaan linear berikut:</p>
+        <p style="text-align:center; font-size:13px;">
+          \(3x + 2y + 4z = 20 \quad (1)\)<br>
+          \(5x + 3y + z = 15 \quad (2)\)<br>
+          \(x + 5y + 5z = 0 \quad (3)\)
+        </p>
+        <p>Nilai dari \(x\) adalah...</p>
+        <div class="options">
+          <div class="option-item">A) 2</div>
+          <div class="option-item">B) 3</div>
+          <div class="option-item">C) 4</div>
+          <div class="option-item">D) 5</div>
+          <div class="option-item">E) 6</div>
+        </div>
+      </div>
+
+      <!-- SOAL 14 -->
+      <div class="question">
+        <div class="q-title">14) <span class="exam-code">LATIHAN PK/14 (Teori Bilangan)</span></div>
+        <p>Jika \(A\) adalah himpunan semua bilangan asli \(n\) sehingga \(n^2 + 2n + 10\) adalah kelipatan 10, maka jumlah dari tiga anggota terkecil dari \(A\) adalah...</p>
+        <div class="short-answer">
+          <div>\(\pm\) <input type="text" value="" placeholder="Isian Singkat"> <span style="font-size:10px; font-style:italic;">(Isian Singkat)</span></div>
+        </div>
+      </div>
+
+      <!-- SOAL 15 -->
+      <div class="question">
+        <div class="q-title">15) <span class="exam-code">LATIHAN PK/15 (Kecukupan Data Bilangan Prima)</span></div>
+        <p>Apakah bilangan bulat positif \(k\) merupakan bilangan prima?</p>
+        <p>Putuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut.</p>
+        <p style="margin-left:10px;">
+          1. \(k + 7\) adalah bilangan prima.<br>
+          2. \(k\) adalah faktor dari 10.
+        </p>
+        <div class="options">
+          <div class="option-item">A) Pernyataan (1) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (2) SAJA tidak cukup.</div>
+          <div class="option-item">B) Pernyataan (2) SAJA cukup untuk menjawab pertanyaan, tetapi pernyataan (1) SAJA tidak cukup.</div>
+          <div class="option-item">C) DUA pernyataan BERSAMA-SAMA cukup untuk menjawab pertanyaan, tetapi SATU pernyataan SAJA tidak cukup.</div>
+          <div class="option-item">D) Pernyataan (1) SAJA cukup atau pernyataan (2) SAJA cukup.</div>
+          <div class="option-item">E) Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">Pengetahuan Kuantitatif <span class="page-num">| Hal. 3</span></div>
+</div>
+
+<!-- ==================== HALAMAN 4 (SOAL 16–20) ==================== -->
+<div class="page">
+  <div class="header-box">PENGETAHUAN KUANTITATIF (SOAL 16–20)</div>
+  <div class="watermark">BELAJAR MINIMAL, HASIL MAKSIMAL</div>
+
+  <div class="columns">
+    <!-- KOLOM KIRI -->
+    <div class="col">
+      <!-- SOAL 16 -->
+      <div class="question">
+        <div class="q-title">16) <span class="exam-code">LATIHAN PK/16 (Diagram Alir dan Rekursi)</span></div>
+        <p>Diberikan sebuah fungsi yang menerima bilangan bulat \(n\) dan mengembalikan sebuah bilangan bulat berdasarkan diagram alir di bawah ini.</p>
+
+        <!-- SVG FLOWCHART -->
+        <div class="map-container">
+          <svg width="230" height="290" viewBox="0 0 230 290">
+            <circle cx="115" cy="14" r="6" fill="#111"/>
+            <line x1="115" y1="20" x2="115" y2="28" stroke="#111" stroke-width="1.5"/>
+            <polygon points="115,28 111,22 119,22" fill="#111"/>
+
+            <rect x="82" y="28" width="66" height="20" rx="6" fill="#f5f5f5" stroke="#444" stroke-width="1.2"/>
+            <text x="115" y="41" font-size="9.5" text-anchor="middle" font-family="Arial">Input n</text>
+            <line x1="115" y1="48" x2="115" y2="56" stroke="#111" stroke-width="1.5"/>
+            <polygon points="115,56 111,50 119,50" fill="#111"/>
+
+            <rect x="78" y="56" width="74" height="20" rx="6" fill="#f5f5f5" stroke="#444" stroke-width="1.2"/>
+            <text x="115" y="69" font-size="9.5" text-anchor="middle" font-family="Arial">Call F(n)</text>
+            <line x1="115" y1="76" x2="115" y2="86" stroke="#111" stroke-width="1.5"/>
+
+            <rect x="20" y="86" width="190" height="162" fill="none" stroke="#111" stroke-width="2"/>
+            <text x="28" y="100" font-size="10" font-weight="bold" font-family="Arial">F(n)</text>
+            <polygon points="115,86 111,92 119,92" fill="#111"/>
+
+            <polygon points="115,98 145,110 115,122 85,110" fill="#fff" stroke="#444" stroke-width="1.2"/>
+            <text x="115" y="113" font-size="8.5" text-anchor="middle" font-family="Arial">n == 0?</text>
+
+            <line x1="85" y1="110" x2="42" y2="110" stroke="#111" stroke-width="1.2"/>
+            <text x="62" y="106" font-size="8" font-family="Arial">Ya</text>
+            <line x1="42" y1="110" x2="42" y2="124" stroke="#111" stroke-width="1.2"/>
+            <rect x="25" y="124" width="38" height="18" rx="5" fill="#f5f5f5" stroke="#444" stroke-width="1.2"/>
+            <text x="44" y="136" font-size="8.5" text-anchor="middle" font-family="Arial">return 0</text>
+
+            <line x1="145" y1="110" x2="160" y2="110" stroke="#111" stroke-width="1.2"/>
+            <text x="148" y="106" font-size="8" font-family="Arial">Tidak</text>
+            <line x1="160" y1="110" x2="160" y2="124" stroke="#111" stroke-width="1.2"/>
+            <polygon points="160,124 182,134 160,144 138,134" fill="#fff" stroke="#444" stroke-width="1.2"/>
+            <text x="160" y="137" font-size="8.5" text-anchor="middle" font-family="Arial">n == 1?</text>
+
+            <line x1="138" y1="134" x2="115" y2="134" stroke="#111" stroke-width="1.2"/>
+            <text x="123" y="131" font-size="8" font-family="Arial">Ya</text>
+            <line x1="115" y1="134" x2="115" y2="144" stroke="#111" stroke-width="1.2"/>
+            <rect x="96" y="144" width="38" height="18" rx="5" fill="#f5f5f5" stroke="#444" stroke-width="1.2"/>
+            <text x="115" y="156" font-size="8.5" text-anchor="middle" font-family="Arial">return 1</text>
+
+            <line x1="182" y1="134" x2="192" y2="134" stroke="#111" stroke-width="1.2"/>
+            <text x="182" y="131" font-size="8" font-family="Arial">Tidak</text>
+            <line x1="192" y1="134" x2="192" y2="148" stroke="#111" stroke-width="1.2"/>
+            <rect x="158" y="148" width="62" height="18" rx="5" fill="#f5f5f5" stroke="#444" stroke-width="1.2"/>
+            <text x="189" y="160" font-size="8.5" text-anchor="middle" font-family="Arial">a &lt;- F(n - 1)</text>
+
+            <line x1="189" y1="166" x2="189" y2="174" stroke="#111" stroke-width="1.2"/>
+            <polygon points="189,174 185,168 193,168" fill="#111"/>
+            <rect x="158" y="174" width="62" height="18" rx="5" fill="#f5f5f5" stroke="#444" stroke-width="1.2"/>
+            <text x="189" y="186" font-size="8.5" text-anchor="middle" font-family="Arial">b &lt;- F(n - 2)</text>
+
+            <line x1="189" y1="192" x2="189" y2="200" stroke="#111" stroke-width="1.2"/>
+            <polygon points="189,200 185,194 193,194" fill="#111"/>
+            <rect x="145" y="200" width="64" height="24" rx="6" fill="#f5f5f5" stroke="#444" stroke-width="1.2"/>
+            <text x="177" y="215" font-size="7.5" text-anchor="middle" font-family="Arial">return 2 * (a + b)</text>
+
+            <line x1="44" y1="142" x2="44" y2="225" stroke="#111" stroke-width="1.2"/>
+            <line x1="115" y1="162" x2="115" y2="225" stroke="#111" stroke-width="1.2"/>
+            <line x1="177" y1="224" x2="177" y2="230" stroke="#111" stroke-width="1.2"/>
+            <line x1="44" y1="225" x2="177" y2="225" stroke="#111" stroke-width="1.2"/>
+            <line x1="105" y1="225" x2="105" y2="233" stroke="#111" stroke-width="1.2"/>
+            <polygon points="105,233 93,242 105,251 117,242" fill="#fff" stroke="#444" stroke-width="1.2"/>
+
+            <line x1="105" y1="251" x2="105" y2="262" stroke="#111" stroke-width="1.2"/>
+            <polygon points="105,262 101,256 109,256" fill="#111"/>
+            <rect x="75" y="262" width="60" height="18" rx="6" fill="#f5f5f5" stroke="#444" stroke-width="1.2"/>
+            <text x="105" y="274" font-size="9" text-anchor="middle" font-family="Arial">Output hasil</text>
+            <line x1="105" y1="280" x2="105" y2="285" stroke="#111" stroke-width="1.2"/>
+            <circle cx="105" cy="288" r="3.5" fill="none" stroke="#111" stroke-width="1.5"/>
+            <circle cx="105" cy="288" r="1.5" fill="#111"/>
+          </svg>
+          <div class="img-caption">Gambar diagram alir digunakan untuk nomor 16 sampai 19</div>
+        </div>
+
+        <div class="note-box">“Catatan: Notasi `A &lt;- B` artinya variabel A akan di-assign dengan nilai B.”</div>
+
+        <p>Berdasarkan diagram alir di atas, nilai yang dihasilkan oleh fungsi tersebut ketika \(n = 2\) adalah...</p>
+        <div class="options">
+          <div class="option-item">A) 1</div>
+          <div class="option-item">B) 2</div>
+          <div class="option-item">C) 3</div>
+          <div class="option-item">D) 4</div>
+          <div class="option-item">E) 6</div>
+        </div>
+      </div>
+
+      <!-- SOAL 17 -->
+      <div class="question">
+        <div class="q-title">17) <span class="exam-code">LATIHAN PK/17 (Diagram Alir dan Rekursi)</span></div>
+        <p>Diberikan sebuah fungsi yang menerima bilangan bulat \(n\) dan mengembalikan sebuah bilangan bulat berdasarkan diagram alir di bawah ini.</p>
+        <p style="font-style:italic; font-size:10.5px;">(Gunakan diagram alir pada nomor 16; gambar digunakan untuk nomor 16 sampai 19)</p>
+        <div class="note-box">“Catatan: Notasi `A &lt;- B` artinya variabel A akan di-assign dengan nilai B.”</div>
+        <p>Nilai dari \(F(3)\) adalah...</p>
+        <div class="options">
+          <div class="option-item">A) 4</div>
+          <div class="option-item">B) 6</div>
+          <div class="option-item">C) 8</div>
+          <div class="option-item">D) 10</div>
+          <div class="option-item">E) 12</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- KOLOM KANAN -->
+    <div class="col">
+      <!-- SOAL 18 -->
+      <div class="question">
+        <div class="q-title">18) <span class="exam-code">LATIHAN PK/18 (Diagram Alir dan Rekursi)</span></div>
+        <p>Diberikan sebuah fungsi yang menerima bilangan bulat \(n\) dan mengembalikan sebuah bilangan bulat berdasarkan diagram alir di bawah ini.</p>
+        <p style="font-style:italic; font-size:10.5px;">(Gunakan diagram alir pada nomor 16; gambar digunakan untuk nomor 16 sampai 19)</p>
+        <div class="note-box">“Catatan: Notasi `A &lt;- B` artinya variabel A akan di-assign dengan nilai B.”</div>
+        <p>Diberikan beberapa pernyataan sebagai berikut.</p>
+        <p style="margin-left:10px;">
+          1. Nilai \(F(4)\) lebih besar dari \(F(3)\).<br>
+          2. Nilai \(F(4)\) merupakan bilangan genap.<br>
+          3. Nilai \(F(4) = 2 \cdot (F(3) + F(2))\).<br>
+          4. Nilai \(F(4)\) habis dibagi 4.
+        </p>
+        <p>Pernyataan yang bernilai benar adalah...</p>
+        <div class="options">
+          <div class="option-item">A) (1) dan (2)</div>
+          <div class="option-item">B) (1) dan (3)</div>
+          <div class="option-item">C) (2) dan (3)</div>
+          <div class="option-item">D) (1), (2), dan (3)</div>
+          <div class="option-item">E) Semua pernyataan benar</div>
+        </div>
+      </div>
+
+      <!-- SOAL 19 -->
+      <div class="question">
+        <div class="q-title">19) <span class="exam-code">LATIHAN PK/19 (Diagram Alir dan Rekursi)</span></div>
+        <p>Diberikan sebuah fungsi yang menerima bilangan bulat \(n\) dan mengembalikan sebuah bilangan bulat berdasarkan diagram alir di bawah ini.</p>
+        <p style="font-style:italic; font-size:10.5px;">(Gunakan diagram alir pada nomor 16; gambar digunakan untuk nomor 16 sampai 19)</p>
+        <div class="note-box">“Catatan: Notasi `A &lt;- B` artinya variabel A akan di-assign dengan nilai B.”</div>
+        <p>Persamaan rekursif yang dapat merepresentasikan diagram alir di atas adalah...</p>
+        <div class="options">
+          <div class="option-item">A) \(F(n) = F(n - 1) + F(n - 2),\quad F(0) = 0, F(1) = 1\)</div>
+          <div class="option-item">B) \(F(n) = 2F(n - 1) + F(n - 2),\quad F(0) = 0, F(1) = 1\)</div>
+          <div class="option-item">C) \(F(n) = 2(F(n - 1) + F(n - 2)),\quad F(0) = 0, F(1) = 1\)</div>
+          <div class="option-item">D) \(F(n) = F(n - 1) + 2F(n - 2),\quad F(0) = 1, F(1) = 1\)</div>
+          <div class="option-item">E) \(F(n) = F(n - 1) + F(n - 2) + 2,\quad F(0) = 0, F(1) = 1\)</div>
+        </div>
+      </div>
+
+      <!-- SOAL 20 -->
+      <div class="question">
+        <div class="q-title">20) <span class="exam-code">LATIHAN PK/20 (Kombinatorika dan Teori Bilangan)</span></div>
+        <p>Diberikan sebuah himpunan \(H\) yang isinya adalah angka-angka faktor prima dari 84. Ada berapa banyak bilangan ganjil tiga angka dengan angka yang berbeda-beda yang bisa dibentuk dari anggota himpunan \(H\)?</p>
+        <div class="options">
+          <div class="option-item">A) 2</div>
+          <div class="option-item">B) 3</div>
+          <div class="option-item">C) 4</div>
+          <div class="option-item">D) 6</div>
+          <div class="option-item">E) 9</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">Pengetahuan Kuantitatif <span class="page-num">| Hal. 4</span></div>
+</div>
+
+<!-- ==================== HALAMAN KHUSUS: KUNCI JAWABAN ==================== -->
+<div class="page">
+  <div class="header-box">KUNCI JAWABAN & KUNCI PEMBAHASAN SINGKAT</div>
+  <div class="watermark">BELAJAR MINIMAL, HASIL MAKSIMAL</div>
+
+  <table class="answer-key-table">
+    <thead>
+      <tr>
+        <th style="width: 8%;">No.</th>
+        <th style="width: 27%;">Tema</th>
+        <th style="width: 15%;">Kunci</th>
+        <th style="width: 50%;">Catatan Singkat</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Domain Fungsi Akar</td>
+        <td class="key-highlight">E</td>
+        <td>Syarat akar di penyebut: \(5 - x > 0 \implies x < 5\).</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Kecukupan Data Aljabar</td>
+        <td class="key-highlight">D</td>
+        <td>Pernyataan 1 memberi \(x=64 \implies \frac{1}{4}x=16\). Pernyataan 2 memberi \(x=64\). Keduanya cukup.</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Statistika Data Tunggal</td>
+        <td class="key-highlight">C</td>
+        <td>Urutkan: 6.5, 6.8, 7.7, 8.0, 8.5. Median (data ke-3) = 7.7.</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Geometri Bidang Datar</td>
+        <td class="key-highlight">E</td>
+        <td>Sisi 16 cm, jari-jari lingkaran 4 cm. Luas 1 daerah arsir = \((4^2 - \frac{1}{4}\pi(4^2)) = 16 - 4\pi = 4(4-\pi)\). Karena ada 2 sisi arsir = \(8(4-\pi)\).</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Barisan Aritmatika</td>
+        <td class="key-highlight">D</td>
+        <td>Sifat barisan aritmatika: \(2(b+c) = (a+b)+(c+a) \implies 2b+2c = 2a+b+c \implies b+c = 2a\). Karena \(2a\) genap, maka \(b+c\) genap sehingga \(b+c\) (suku kedua) pasti genap.</td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td>Barisan Aritmatika</td>
+        <td class="key-highlight">I: Salah<br>II: Benar<br>III: Benar<br>IV: Salah<br>V: Benar</td>
+        <td>Gunakan syarat \(b+c = 2a\).<br>I: \(b+c=3\), \(2a=2\) (Salah).<br>II: \(1+(-3)=-2\), \(2(-1)=-2\) (Benar).<br>III: \(3+1=4\), \(2(2)=4\) (Benar).<br>IV: \(2+(-1)=1\), \(2(1)=2\) (Salah).<br>V: \(-5+1=-4\), \(2(-2)=-4\) (Benar).</td>
+      </tr>
+      <tr>
+        <td>7</td>
+        <td>Matriks dan Determinan</td>
+        <td class="key-highlight">C</td>
+        <td>\(\det(A) = -7-6=-13\); \(\det(B)=33+5=38\); \(\det(C)=16+24=40\).<br>\(\det(A^2 B C^{-1}) = \frac{(-13)^2 \cdot 38}{40} = \frac{169 \cdot 19}{20} = \frac{3211}{20}\).</td>
+      </tr>
+      <tr>
+        <td>8</td>
+        <td>Kombinatorika</td>
+        <td class="key-highlight">C</td>
+        <td>Pilih 3 angka berbeda dari 9 angka (1–9): \(\binom{9}{3} = 84\). Karena \(a>b>c\), urutan digit sudah unik.</td>
+      </tr>
+      <tr>
+        <td>9</td>
+        <td>Geometri Analitik</td>
+        <td class="key-highlight">B</td>
+        <td>Garis \(4x = y-3 \implies x = \frac{1}{4}y - \frac{3}{4}\).<br>\(d_1 = |0 - (\frac{2}{4}-\frac{3}{4})| = \frac{1}{4}\).<br>\(d_2 = |-1 - (\frac{3}{4}-\frac{3}{4})| = 1\).<br>\(d_3 = |2 - (\frac{3}{4}-\frac{3}{4})| = 2\).<br>Rata-rata = \(\frac{0.25+1+2}{3} = \frac{3.25}{3} = \frac{13/4}{3} = \frac{13}{12} = 1\frac{1}{12}\).</td>
+      </tr>
+      <tr>
+        <td>10</td>
+        <td>Komposisi Fungsi</td>
+        <td class="key-highlight">C</td>
+        <td>\(f(x) = \frac{x-8011}{x-1}\) adalah fungsi involusi (\(f(f(x))=x\)). 6 kali komposisi (genap) = 2024.</td>
+      </tr>
+      <tr>
+        <td>11</td>
+        <td>Fungsi Invers & Kuantitas</td>
+        <td class="key-highlight">B</td>
+        <td>\(f^{-1}(f(x)+4)=7 \implies f(x)+4 = f(7)\). \(f(7)=\frac{22}{8}=\frac{11}{4}\).<br>\(f(x) = -\frac{5}{4} \implies \frac{2x+8}{x+1} = -\frac{5}{4} \implies 8x+32 = -5x-5 \implies 13x = -37\).<br>Maka \(P = -37 < -36 = Q\).</td>
+      </tr>
+      <tr>
+        <td>12</td>
+        <td>Perbandingan Kuantitas Aljabar</td>
+        <td class="key-highlight">B</td>
+        <td>\(P = \frac{(1-x^2)(1+x^2)}{1-x^2} = 1+x^2\). Untuk \(0<x<1\), \(x^2 < x < \sqrt{x}\), sehingga \(1+x^2 < 1+\sqrt{x}\). Jadi \(P < Q\).</td>
+      </tr>
+      <tr>
+        <td>13</td>
+        <td>Sistem Persamaan Linear</td>
+        <td class="key-highlight">D</td>
+        <td>Eliminasi: (1) - 4(3) \(\to -x - 18y = 20 \implies x+18y=-20\).<br>(2) - (3) \(\to 4x - 2y = 15\).<br>Substitusi menghasilkan \(x = 5\).</td>
+      </tr>
+      <tr>
+        <td>14</td>
+        <td>Teori Bilangan</td>
+        <td class="key-highlight">36</td>
+        <td>\(n^2+2n+10 = (n+1)^2 + 9 \equiv 0 \pmod{10} \implies (n+1)^2 \equiv 1 \pmod{10}\).<br>\(n+1 \equiv 1, 9 \pmod{10} \implies n \equiv 0, 8 \pmod{10}\).<br>Anggota terkecil: 8, 10, 18 (jika asli mulai 1). Jumlah = \(8+10+18 = 36\).</td>
+      </tr>
+      <tr>
+        <td>15</td>
+        <td>Kecukupan Data Bilangan Prima</td>
+        <td class="key-highlight">A</td>
+        <td>(1) Jika \(k+7\) prima dan \(k>0\), satu-satunya kemungkinan agar \(k\) prima/genap: jika \(k\) ganjil, \(k+7\) genap > 2 (tidak prima). Maka \(k\) harus genap, satu-satunya prima genap adalah \(k=2\). Cukup (menjawab Ya).<br>(2) Faktor 10: 1, 2, 5, 10 (prima/tidak bervariasi). Tidak cukup.</td>
+      </tr>
+      <tr>
+        <td>16</td>
+        <td>Diagram Alir dan Rekursi</td>
+        <td class="key-highlight">B</td>
+        <td>\(F(0)=0, F(1)=1\).<br>\(F(2) = 2(F(1)+F(0)) = 2(1+0) = 2\).</td>
+      </tr>
+      <tr>
+        <td>17</td>
+        <td>Diagram Alir dan Rekursi</td>
+        <td class="key-highlight">B</td>
+        <td>\(F(3) = 2(F(2)+F(1)) = 2(2+1) = 6\).</td>
+      </tr>
+      <tr>
+        <td>18</td>
+        <td>Diagram Alir dan Rekursi</td>
+        <td class="key-highlight">E</td>
+        <td>\(F(4) = 2(F(3)+F(2)) = 2(6+2) = 16\).<br>Semua pernyataan (1) 16>6; (2) genap; (3) \(16=2(6+2)\); (4) 16 habis dibagi 4 adalah benar.</td>
+      </tr>
+      <tr>
+        <td>19</td>
+        <td>Diagram Alir dan Rekursi</td>
+        <td class="key-highlight">C</td>
+        <td>Basis \(F(0)=0, F(1)=1\); langkah rekursif mengembalikan \(2 \cdot (a+b) = 2(F(n-1)+F(n-2))\).</td>
+      </tr>
+      <tr>
+        <td>20</td>
+        <td>Kombinatorika dan Teori Bilangan</td>
+        <td class="key-highlight">C</td>
+        <td>Faktor prima 84: \(H = \{2, 3, 7\}\).<br>Bilangan ganjil 3 digit berbeda dari \(\{2,3,7\}\): digit terakhir harus ganjil (3 atau 7).<br>2 pilihan satuan \(\times\) 2 pilihan ratusan \(\times\) 1 pilihan puluhan = 4 bilangan.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="footer">Kunci Jawaban Pengetahuan Kuantitatif <span class="page-num">| Hal. Kunci</span></div>
+</div>
+
+</body>
+</html>
